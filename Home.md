@@ -24,3 +24,6 @@ Leaders today cannot answer:
 *   **Operational Control:** Not just a document repository—a policy engine that blocks non-compliant actions.
 
 [Get Started >](https://github.com/TamTunnel/AI-Governance-Hub)
+
+---
+*Note: For important details on what this platform does NOT do (e.g., automatic discovery, legal certification), please see the [Limitations & Non-Goals](https://github.com/TamTunnel/AI-Governance-Hub#limitations--non-goals) section in the main README.*
